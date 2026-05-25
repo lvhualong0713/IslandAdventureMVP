@@ -1,0 +1,22 @@
+{
+  "name": "island-adventure-mvp",
+  "uuid": "d1e2f3a4-b5c6-7890-abcd-ef1234567890",
+  "version": "1.0.0",
+  "description": "孤岛冒险-三消对战 MVP",
+  "main": "index.js",
+  "creator": {
+    "version": "3.8.0"
+  },
+  "scripts": {
+    "test": "jest --config jest.config.js --verbose"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.11",
+    "typescript": "^6.0.3"
+  }
+}
